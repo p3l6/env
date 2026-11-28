@@ -59,7 +59,7 @@
         "editor.foreground": "#E0E5EBFF",
         "editor.background": "#2A2E33FF",
         "editor.gutter.background": "#2A2E33FF",
-        "editor.subheader.background": "#F7F7F7FF",
+        "editor.subheader.background": "#393a40ff",
         "editor.active_line.background": "#44484DFF",
         "editor.highlighted_line.background": "#00000013",
         "editor.line_number": "#9DA2A8FF",
